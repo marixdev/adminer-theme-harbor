@@ -2,9 +2,9 @@
 
 A standalone light and dark Adminer theme by [Mini Panel](https://mpanel.biz), a lightweight VPS control panel. Mini Panel is not required.
 
-**[Demo URL — deployment pending](https://pdm.mpanel.biz/adminer/)** · [Light screenshot](screenshot-light.png) · [Dark screenshot](screenshot-dark.png)
+**[Live demo](https://pdm.mpanel.biz/adminer/)** · [Light screenshot](screenshot-light.png) · [Dark screenshot](screenshot-dark.png)
 
-The prepared demo is configured to sign in automatically to read-only sample data. Deployment is awaiting temporary file access to the demo site. Use the sun/moon button beside **Logout** to switch palettes. Demo authentication and the notice at the bottom belong to the demonstration site and are not part of this theme.
+The demo signs in automatically to read-only sample data. Use the sun/moon button to switch palettes (beside **Logout** on desktop and in the top corner on mobile). Demo authentication and the notice at the bottom belong to the demonstration site and are not part of this theme.
 
 ## Install
 
