@@ -1,4 +1,4 @@
-/* Harbor 1.0.0 for Adminer 6.3 — by Mini Panel (https://mpanel.biz). SPDX-License-Identifier: GPL-3.0-only */
+/* Harbor 1.0.1 for Adminer 6.3 — by Mini Panel (https://mpanel.biz). SPDX-License-Identifier: GPL-3.0-only */
 /* ---------- Tokens ---------- */
 html {
 	--sidebar-w: 272px;
@@ -177,17 +177,19 @@ mark { background: #fde68a; color: inherit; border-radius: 2px; }
 #h1, #h1:visited { color: #fff !important; font-style: normal; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; min-width: 0; }
 #h1 span { font-size: 13px; font-weight: 500; }
 #h1:hover { text-decoration: none; }
+/* Preserve Adminer's original blue/red SVG; monochrome filters erase its detail. */
 #logo {
-	width: 26px;
-	height: 26px;
+	width: 30px;
+	height: 30px;
 	margin: 0;
-	padding: 4px;
+	padding: 0;
 	box-sizing: border-box;
-	border-radius: 7px;
-	background: var(--primary);
-	filter: brightness(0) invert(1);
-	background-color: transparent;
-	box-shadow: inset 0 0 0 1.5px currentColor;
+	border-radius: 0;
+	background: transparent;
+	filter: none;
+	box-shadow: none;
+	object-fit: contain;
+	flex: none;
 }
 #menu h1 .version {
 	margin-inline-start: auto;

@@ -1,5 +1,5 @@
 <?php
-/** Harbor 1.0.0 — appearance only. SPDX-License-Identifier: GPL-3.0-only */
+/** Harbor 1.0.1 — appearance only. SPDX-License-Identifier: GPL-3.0-only */
 class HarborTheme extends Adminer\Plugin {
     function head($dark = null) {
         ?>
@@ -37,7 +37,7 @@ class HarborTheme extends Adminer\Plugin {
     }
 
     function css() {
-        return ['adminer.css?v=1.0.0' => 'light'];
+        return ['adminer.css?v=1.0.1' => 'light'];
     }
 }
 return new HarborTheme();

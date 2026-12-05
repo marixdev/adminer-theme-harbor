@@ -25,7 +25,7 @@ The optional switcher remembers the palette in browser local storage under `harb
 
 ## Scope and compatibility
 
-- Version **1.0.0**, targeted and integration-tested against **Adminer 6.3.2** with PHP 8.4 and MySQL-compatible sample data.
+- Version **1.0.1**, targeted and integration-tested against **Adminer 6.3.2** with PHP 8.4 and MySQL-compatible sample data.
 - Styles the navigation, database/table views, forms, SQL editor, messages and login screen.
 - Includes responsive navigation and light/dark palettes. Uses modern CSS such as custom properties, `:has()` and CSS masks; use a current browser.
 - The theme changes presentation only. It preserves Adminer's branding and normal database login. It contains no database credentials, Mini Panel ticket exchange, panel socket access, installer or access-control policy.
